@@ -28,7 +28,7 @@ This is a pixel-perfect e-commerce product page built using the **Replo** no-cod
 
 
 
-## 🚀 Click the Video Below To View The Magic Box Page
+## 🚀 Click the Video Below To View The Magic Box Replo Page
 
 [![Replo page video preview](https://github.com/user-attachments/assets/17ac6f08-6633-4ffa-9be6-9c9fbe652f3f)](https://www.loom.com/share/fafe1255dc264db5bda15caac79ff78c)
 
